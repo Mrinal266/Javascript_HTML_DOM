@@ -1,0 +1,31 @@
+body {
+    align-items: center;
+}
+
+.zoo {
+background-color: rgb(47, 136, 106);
+padding: 5px;
+border: 3px solid olivedrab;
+border-radius: 5px;
+margin-left: 480px;
+margin-right: 480px;
+text-align: left;
+}
+
+.zone {
+    background-color: rgb(47, 136, 106);
+    border: 1px solid olivedrab;
+    padding: 8px;
+    margin: 10px 10px;
+    border-radius: 5px;
+}
+
+#btnzoo {
+    background-color: orange;
+    color: white;
+    border: 1px solid rgb(47, 136, 106);
+    border-radius: 30px;
+    margin-top: 10px;
+    padding: 10px 10px;
+    font-weight: bold;
+}
